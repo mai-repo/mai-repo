@@ -14,9 +14,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi there -- I'm ✨ Mai! 🧚‍♀️✨ 
+# Hi there -- I'm Mai!
 
-💖 I'm a Full-Stack Developer with a background in higher education and the non-profit sector, where I worked closely with people with disabilities. Currently, I’m collaborating with two different engineering teams, which has strengthened my ability to communicate effectively, adapt quickly, and contribute as a reliable team player. I’m passionate about designing efficient APIs and building accessible, user-centered applications. 
+I'm a Full-Stack Developer with a background in higher education and the non-profit sector, where I worked closely with people with disabilities. Currently, I’m collaborating with two different engineering teams, which has strengthened my ability to communicate effectively, adapt quickly, and contribute as a reliable team player. I’m passionate about designing efficient APIs and building accessible, user-centered applications. 
 
 ### About Me
 - 🎓 Transitioned from higher education/nonprofit sector, with a focus on disability advocacy.
