@@ -23,7 +23,6 @@ Here are some ideas to get you started:
 - 💬 Ask me about JavaScript, React, Svelte, Node.js, and accessibility in tech.
 - 🌍 Based in Brooklyn but from New Orleans -- the heart of bounce music and genuine connections.
 - 💡 One of my special interests is psychology and understanding human relationships.
-- 🎧 Lover of sad-girl indie/alternative music as well as some light post-punk tunes and anything that feels like the soundtrack from a coming-of-age film. 
 
 ### Tech & Tools  
 
@@ -40,18 +39,6 @@ Here are some ideas to get you started:
 
 ### Projects I'm Proud Of
 
-### 🍜✨ [VietSpark](https://vietspark-v1.vercel.app/)  
-Developed the front-end UI for an interactive cooking platform using Svelte, JavaScript, and Tailwind CSS. Integrated OpenAI GPT for AI-powered recipe suggestions while optimizing performance and accessibility. Proudly built by an all-Vietnamese engineering team.➡️ [**Click here to try it out!**](https://vietspark-v1.vercel.app/)  
-
-### 💖 [Mai Code Challenge](https://github.com/mai-repo/Mai-Code-Challenge)
-Mai Code Challenges simplifies coding interview prep by providing distraction-free, randomly generated coding challenges and feedback—mimicking real interview unpredictability without the clutter of traditional platforms.➡️ [**Click here to check it out!**](https://mai-code-challenge.vercel.app/)
-
 ### Let's Connect!
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/mai-th2024/)
-  
-### Fun Fact
-
-- Did you know that one of my hobbies is ceramics? I'm particularly interested in hand-building and recreating objects I've lost throughout my life. One day, I plan to showcase pieces inspired by the items I lost during Hurricane Katrina when I was nine.
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-%23FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ttmail)
