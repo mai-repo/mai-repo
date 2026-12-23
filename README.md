@@ -16,12 +16,12 @@ Here are some ideas to get you started:
 
 # Hi there -- I'm Mai!
 
-I'm a Full-Stack Developer with a background in higher education and the non-profit sector, where I worked closely with people with disabilities. Currently, I’m collaborating with two different engineering teams, which has strengthened my ability to communicate effectively, adapt quickly, and contribute as a reliable team player. I’m passionate about designing efficient APIs and building accessible, user-centered applications. 
+I'm a Full-Stack Developer with a background in higher education and the non-profit sector, where I worked closely with people with disabilities. Currently, I’m working on a side project to recreate Netflix from scratch. 
 
 ### About Me
 - 🎓 Transitioned from higher education/nonprofit sector, with a focus on disability advocacy.
-- 💬 Ask me about JavaScript, React, Svelte, Node.js, and accessibility in tech.
-- 🌍 Based in Brooklyn but from New Orleans -- the heart of bounce music and genuine connections.
+- 💬 Ask me my music interests. I'm currently pursuing an Associates in music studies.
+- 🌍 Based in Brooklyn but from New Orleans. 
 - 💡 One of my special interests is psychology and understanding human relationships.
 
 ### Tech & Tools  
@@ -36,8 +36,6 @@ I'm a Full-Stack Developer with a background in higher education and the non-pro
 ![Beautiful Soup](https://img.shields.io/badge/-Beautiful%20Soup-4B8BBE?style=flat&logo=python&logoColor=white)
 ![Google reCAPTCHA](https://img.shields.io/badge/-Google%20reCAPTCHA-4285F4?style=flat&logo=google&logoColor=white)
 ![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
-
-### Projects I'm Proud Of
 
 ### Let's Connect!
 
